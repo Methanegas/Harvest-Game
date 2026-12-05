@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://djtdwl305sjg1"]
+
+[ext_resource type="Script" uid="uid://bb01ask2trki7" path="res://world.gd" id="1_036b0"]
+[ext_resource type="PackedScene" uid="uid://dwjo6dyqego31" path="res://node_3d.tscn" id="1_f3sb7"]
+[ext_resource type="PackedScene" uid="uid://gn632tnpmk7" path="res://cheese.tscn" id="2_fj7yv"]
+[ext_resource type="PackedScene" uid="uid://br7cy53egyg4w" path="res://player/blob.tscn" id="4_036b0"]
+[ext_resource type="Script" uid="uid://b1wmq5h41d73" path="res://score_label.gd" id="4_aqk2v"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_emppn"]
+size = Vector3(30, 1, 30)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wbmk3"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="LabelSettings" id="LabelSettings_wbmk3"]
+font_size = 32
+
+[node name="Node3D" type="Node3D" unique_id=2058071212]
+script = ExtResource("1_036b0")
+cheese_scene = ExtResource("2_fj7yv")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2114837485]
+visible = false
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=2098680400]
+mesh = SubResource("BoxMesh_emppn")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1606307527]
+shape = SubResource("BoxShape3D_wbmk3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1831368217]
+transform = Transform3D(0.8660254, -0.08682409, 0.49240386, 0, 0.9848077, 0.17364818, -0.5, -0.15038373, 0.8528685, 6, 4, 23.804375)
+shadow_enabled = true
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=568664490]
+transform = Transform3D(0.49999997, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, 0.49999997, 6, 4, 23.804375)
+shadow_enabled = true
+
+[node name="CharacterBody3D" parent="." unique_id=1919373782 instance=ExtResource("1_f3sb7")]
+transform = Transform3D(1.0000669, 0, 0, 0, 1.0000669, 0, 0, 0, 1.0000669, 30.245544, 1.2584492, 20.412209)
+
+[node name="Cheese2" parent="CharacterBody3D" unique_id=1112498456 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7364388, 8.519665, -30.104683)
+
+[node name="Cheese" parent="CharacterBody3D/Cheese2" unique_id=1350979158 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.077066, 4.0521536, 8.314045)
+
+[node name="Cheese" parent="." unique_id=1099413012 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.245544, 1.1196713, 22.412209)
+
+[node name="Cheese" parent="Cheese" unique_id=570608113 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.492966, 18.420815, -17.389282)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=757503734]
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer" unique_id=139496593]
+offset_left = 24.0
+offset_top = 20.0
+offset_right = 145.0
+offset_bottom = 65.0
+text = "Score: 0"
+label_settings = SubResource("LabelSettings_wbmk3")
+script = ExtResource("4_aqk2v")
+
+[node name="Terrain" type="CSGCombiner3D" parent="." unique_id=1327834720]
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Terrain" unique_id=480754696]
+size = Vector3(100, 1.5, 100)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Terrain" unique_id=737092531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.245544, 1.5, 20.412209)
+size = Vector3(5, 1.5, 10)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="Terrain" unique_id=1539095920]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 24.551262, 8.239073, -10.982334)
+size = Vector3(5, 1.5, 10)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="Terrain" unique_id=1269752906]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 24.551262, 19.825214, -10.982334)
+size = Vector3(5, 1.5, 10)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="Terrain" unique_id=451683175]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 14.209331, 12.481186, -22.561794)
+size = Vector3(5, 1.5, 10)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Terrain" unique_id=124829525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.951546, 3, 16.371208)
+size = Vector3(10, 1.5, 1)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="Terrain" unique_id=301404788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.548164, 5.5738115, 18.770885)
+size = Vector3(3, 1.5, 10)
+
+[node name="CSGBox3D21" type="CSGBox3D" parent="Terrain" unique_id=880511026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.487835, 5.5738115, 28.937246)
+size = Vector3(1, 1.5, 10)
+
+[node name="CSGBox3D22" type="CSGBox3D" parent="Terrain" unique_id=385417571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.487835, 5.5738115, 36.547356)
+size = Vector3(10, 1.5, 5)
+
+[node name="CSGBox3D23" type="CSGBox3D" parent="Terrain" unique_id=1934539022]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.593258, 1.2499552, 36.547356)
+size = Vector3(10, 1.5, 5)
+
+[node name="CSGBox3D24" type="CSGBox3D" parent="Terrain" unique_id=1835399089]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.593258, 5.5738115, 7.203349)
+size = Vector3(5, 1.5, 5)
+
+[node name="CSGBox3D25" type="CSGBox3D" parent="Terrain" unique_id=356603735]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.593258, 7.4435186, 4.1680613)
+size = Vector3(1, 5, 5)
+
+[node name="CSGBox3D28" type="CSGBox3D" parent="Terrain" unique_id=1187206495]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.593258, 18.294018, 5.651147)
+size = Vector3(10, 1.5, 15)
+
+[node name="CSGBox3D29" type="CSGBox3D" parent="Terrain" unique_id=1519611989]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.593258, 20.163723, 0.08876991)
+size = Vector3(1, 5, 15)
+
+[node name="CSGBox3D26" type="CSGBox3D" parent="Terrain" unique_id=546909306]
+transform = Transform3D(-0.005876074, 0, 0.9999827, 0, 1, 0, -0.9999827, 0, -0.005876074, -16.551275, 15.233705, 38.04775)
+size = Vector3(5, 1.5, 5)
+
+[node name="CSGBox3D27" type="CSGBox3D" parent="Terrain" unique_id=1783154695]
+transform = Transform3D(-0.005876074, 0, 0.9999827, 0, 1, 0, -0.9999827, 0, -0.005876074, -16.533438, 17.103413, 41.082985)
+size = Vector3(1, 5, 5)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="Terrain" unique_id=1756987272]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 20.705864, 15.355204, -20.158535)
+size = Vector3(10, 30, 1)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="Terrain" unique_id=802261801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.39289, 4.4541836, 16.334389)
+size = Vector3(7, 1.5, 1)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="Terrain" unique_id=998352590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.912546, 5.97952, 16.334387)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="Terrain" unique_id=2140669107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28.569061, 1.6627655, -27.235994)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="Terrain" unique_id=1570327048]
+transform = Transform3D(0.7609392, 0, 0.6488232, 0, 1, 0, -0.6488232, 0, 0.7609392, -31.211288, 3.206418, -26.4818)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="Terrain" unique_id=288965665]
+transform = Transform3D(0.06235355, 0, 0.9980541, 0, 1, 0, -0.9980541, 0, 0.06235355, -33.016502, 4.7093697, -23.740074)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="Terrain" unique_id=1108985648]
+transform = Transform3D(-0.7107427, 0, 0.70345217, 0, 1, 0, -0.70345217, 0, -0.7107427, -32.545067, 5.818117, -21.326305)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="Terrain" unique_id=636567023]
+transform = Transform3D(-0.9968145, 0, -0.079755455, 0, 1, 0, 0.079755455, 0, -0.9968145, -30.399883, 7.296608, -20.598991)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="Terrain" unique_id=2007531633]
+transform = Transform3D(-0.7465304, 0, -0.6653513, 0, 1, 0, 0.6653513, 0, -0.7465304, -28.547153, 8.583934, -21.601639)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="Terrain" unique_id=668478414]
+transform = Transform3D(-0.13636887, 0, -0.99065816, 0, 1, 0, 0.99065816, 0, -0.13636887, -27.076454, 10.127586, -23.922676)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="Terrain" unique_id=1632130987]
+transform = Transform3D(0.61750776, 0, -0.7865648, 0, 1, 0, 0.7865648, 0, 0.61750776, -27.553019, 11.630538, -27.170559)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="Terrain" unique_id=474929451]
+transform = Transform3D(0.99863386, 0, -0.052254885, 0, 1, 0, 0.052254885, 0, 0.99863386, -29.510963, 12.739285, -28.65884)
+size = Vector3(4, 1.5, 1)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="Terrain" unique_id=1322571398]
+transform = Transform3D(0.9840561, 0, 0.1778585, 0, 1, 0, -0.1778585, 0, 0.9840561, -35.22805, 14.217776, -23.886414)
+size = Vector3(10, 1.5, 10.11)
+
+[node name="Thing" parent="." unique_id=1710521899 instance=ExtResource("4_036b0")]
+
+[node name="Cheese" parent="Thing/Target/SpringArm3D/Camera3D" parent_id_path=PackedInt32Array(1710521899, 1184818641) index="0" unique_id=2096652950 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.12957, 14.045798, 7.5212107)
+
+[editable path="Thing"]

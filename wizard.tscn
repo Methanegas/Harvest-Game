@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dxbxlxpcedonp"]
+
+[ext_resource type="PackedScene" uid="uid://b2cxx1n54w2ei" path="res://Wizard/Wizard.fbx" id="1_0isxx"]
+
+[node name="Wizard" unique_id=1845276131 instance=ExtResource("1_0isxx")]

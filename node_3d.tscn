@@ -1,0 +1,638 @@
+[gd_scene format=3 uid="uid://dwjo6dyqego31"]
+
+[ext_resource type="PackedScene" uid="uid://br7cy53egyg4w" path="res://player/blob.tscn" id="1_a202f"]
+[ext_resource type="Texture2D" uid="uid://c53gr5r40vbso" path="res://qwantani_dusk_2_puresky_4k.exr" id="2_noarx"]
+[ext_resource type="Shader" uid="uid://demkne2yu423e" path="res://Cheese hat.gdshader" id="3_tereu"]
+[ext_resource type="PackedScene" uid="uid://b2cxx1n54w2ei" path="res://Wizard/Wizard.fbx" id="4_r3fl7"]
+[ext_resource type="Script" uid="uid://5n114sflp4m5" path="res://Wizard/wizard.gd" id="5_jka67"]
+[ext_resource type="Texture2D" uid="uid://dc4f124it5waa" path="res://Wizard/wizard.png" id="6_6iypd"]
+[ext_resource type="PackedScene" uid="uid://gn632tnpmk7" path="res://cheese.tscn" id="6_i5arm"]
+[ext_resource type="Texture2D" uid="uid://ejq0s3x4me51" path="res://ice.jpg" id="6_jsk3o"]
+[ext_resource type="Script" uid="uid://bme7ah0crh1bk" path="res://ice.gd" id="6_wc5p8"]
+[ext_resource type="Texture2D" uid="uid://crjdd4vmdutax" path="res://cheese.jpg" id="8_4arys"]
+[ext_resource type="Script" uid="uid://bgcrboinghdwc" path="res://magma.gd" id="8_jsk3o"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_noarx"]
+panorama = ExtResource("2_noarx")
+energy_multiplier = 0.3
+
+[sub_resource type="Sky" id="Sky_a0tk4"]
+sky_material = SubResource("PanoramaSkyMaterial_noarx")
+
+[sub_resource type="Environment" id="Environment_a202f"]
+background_mode = 2
+sky = SubResource("Sky_a0tk4")
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_noarx"]
+
+[sub_resource type="Compositor" id="Compositor_a0tk4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_8tsx8"]
+size = Vector3(1.7932129, 1, 2.7167358)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_picb4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tereu"]
+render_priority = 0
+shader = ExtResource("3_tereu")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ealrb"]
+radius = 0.06738281
+height = 0.69997305
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jsnrv"]
+radius = 0.059570313
+height = 0.6101108
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_lggff"]
+radius = 0.07128906
+height = 0.5878871
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tereu"]
+albedo_texture = ExtResource("6_6iypd")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jka67"]
+radius = 0.2355957
+height = 0.4711914
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_i5arm"]
+radius = 0.20214844
+height = 0.9728178
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wc5p8"]
+radius = 0.1953125
+height = 1.3750962
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jsk3o"]
+radius = 0.15283203
+height = 0.30566406
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4arys"]
+radius = 0.39453125
+height = 0.9902344
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6iypd"]
+radius = 0.09375
+height = 0.7314453
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tereu"]
+radius = 0.1928711
+height = 1.2184277
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_cdqbm"]
+radius = 0.1821289
+height = 1.4403188
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_imku0"]
+radius = 0.11328125
+height = 0.79082656
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wlxy5"]
+radius = 0.08935547
+height = 0.6296699
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3v7ru"]
+radius = 0.20654297
+height = 1.1867285
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tcnuu"]
+radius = 0.21142578
+height = 1.4453791
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_tuemg"]
+radius = 0.12011719
+height = 0.6459626
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8tsx8"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_picb4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4arys"]
+albedo_texture = ExtResource("6_jsk3o")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lhju7"]
+size = Vector3(1, 1, 1.1459961)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6iypd"]
+albedo_texture = ExtResource("8_4arys")
+
+[node name="Node3D" type="Node3D" unique_id=1931575596]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1437248037]
+transform = Transform3D(100.000015, 0, 0, 0, -4.3711392e-08, -100.00001, 0, 1, -4.371139e-06, 0, 14.016514, 20.4071)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=692528862]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1859435005]
+environment = SubResource("Environment_a202f")
+camera_attributes = SubResource("CameraAttributesPractical_noarx")
+compositor = SubResource("Compositor_a0tk4")
+
+[node name="thing" parent="." unique_id=1710521899 instance=ExtResource("1_a202f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9901006, 0.019147754)
+
+[node name="Body" parent="thing" index="1" unique_id=1549934786]
+damping_coefficient = 0.24
+ray_pickable = false
+disable_mode = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=786293196]
+
+[node name="ScoreLable" type="Label" parent="CanvasLayer" unique_id=2110123591]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Terrain" type="StaticBody3D" parent="." unique_id=960114160]
+transform = Transform3D(100, 0, 0, 0, 1, 0, 0, 0, 100, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Terrain" unique_id=840253409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10203385, 0.001953125, 0.13658977)
+mesh = SubResource("BoxMesh_8tsx8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Terrain" unique_id=704182548]
+shape = SubResource("BoxShape3D_picb4")
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=599887635]
+
+[node name="Cheese" parent="Node3D2" unique_id=1112498456 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, -6.035501)
+
+[node name="Cheese2" parent="Node3D2" unique_id=1847223407 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.86441, 0.75924873, -6.035501)
+
+[node name="Cheese3" parent="Node3D2" unique_id=608361540 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.296361, 0.75924873, -6.035501)
+
+[node name="Cheese4" parent="Node3D2" unique_id=777823464 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, -6.035501)
+
+[node name="Cheese5" parent="Node3D2" unique_id=679567446 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.86441, 0.75924873, -3.4094582)
+
+[node name="Cheese6" parent="Node3D2" unique_id=501632693 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.296361, 0.75924873, -3.4094582)
+
+[node name="Cheese7" parent="Node3D2" unique_id=563450928 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, -3.4094582)
+
+[node name="Cheese8" parent="Node3D2" unique_id=134722191 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.86441, 0.75924873, -0.5550833)
+
+[node name="Cheese9" parent="Node3D2" unique_id=2095458373 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.296361, 0.75924873, -0.5550833)
+
+[node name="Cheese10" parent="Node3D2" unique_id=1638539041 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, -0.5550833)
+
+[node name="Cheese11" parent="Node3D2" unique_id=1862514183 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, 2.022572)
+
+[node name="Cheese12" parent="Node3D2" unique_id=1085217038 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.86441, 0.75924873, 2.022572)
+
+[node name="Cheese13" parent="Node3D2" unique_id=1004738757 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.296361, 0.75924873, 2.022572)
+
+[node name="Cheese14" parent="Node3D2" unique_id=1611757738 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, 2.022572)
+
+[node name="Cheese15" parent="Node3D2" unique_id=1372265415 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.86441, 0.75924873, 4.648615)
+
+[node name="Cheese16" parent="Node3D2" unique_id=368162912 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.296361, 0.75924873, 4.648615)
+
+[node name="Cheese17" parent="Node3D2" unique_id=1300735885 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, 4.648615)
+
+[node name="Cheese18" parent="Node3D2" unique_id=2057815865 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.86441, 0.75924873, 7.50299)
+
+[node name="Cheese19" parent="Node3D2" unique_id=478228293 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.296361, 0.75924873, 7.50299)
+
+[node name="Cheese20" parent="Node3D2" unique_id=816662419 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.238773, 0.75924873, 7.50299)
+
+[node name="Cheese21" parent="Node3D2" unique_id=2006588512 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, -6.035501)
+
+[node name="Cheese22" parent="Node3D2" unique_id=109567994 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.289536, 0.75924873, -6.035501)
+
+[node name="Cheese23" parent="Node3D2" unique_id=280328088 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.721485, 0.75924873, -6.035501)
+
+[node name="Cheese24" parent="Node3D2" unique_id=1440505512 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, -6.035501)
+
+[node name="Cheese25" parent="Node3D2" unique_id=2129225824 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.289536, 0.75924873, -3.4094582)
+
+[node name="Cheese26" parent="Node3D2" unique_id=10676464 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.721485, 0.75924873, -3.4094582)
+
+[node name="Cheese27" parent="Node3D2" unique_id=2048861854 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, -3.4094582)
+
+[node name="Cheese28" parent="Node3D2" unique_id=2070102528 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.289536, 0.75924873, -0.5550833)
+
+[node name="Cheese29" parent="Node3D2" unique_id=936078609 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.721485, 0.75924873, -0.5550833)
+
+[node name="Cheese30" parent="Node3D2" unique_id=682737024 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, -0.5550833)
+
+[node name="Cheese31" parent="Node3D2" unique_id=877431721 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, 2.022572)
+
+[node name="Cheese32" parent="Node3D2" unique_id=1473220391 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.289536, 0.75924873, 2.022572)
+
+[node name="Cheese33" parent="Node3D2" unique_id=181482516 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.721485, 0.75924873, 2.022572)
+
+[node name="Cheese34" parent="Node3D2" unique_id=1729406235 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, 2.022572)
+
+[node name="Cheese35" parent="Node3D2" unique_id=934450883 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.289536, 0.75924873, 4.648615)
+
+[node name="Cheese36" parent="Node3D2" unique_id=1065515655 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.721485, 0.75924873, 4.648615)
+
+[node name="Cheese37" parent="Node3D2" unique_id=1906031192 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, 4.648615)
+
+[node name="Cheese38" parent="Node3D2" unique_id=195735268 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.289536, 0.75924873, 7.50299)
+
+[node name="Cheese39" parent="Node3D2" unique_id=265770771 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.721485, 0.75924873, 7.50299)
+
+[node name="Cheese40" parent="Node3D2" unique_id=1668193704 instance=ExtResource("6_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.663898, 0.75924873, 7.50299)
+
+[node name="Wizard" parent="." unique_id=1845276131 node_paths=PackedStringArray("follow_target") instance=ExtResource("4_r3fl7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.335943, 5.513596, 10.988075)
+script = ExtResource("5_jka67")
+suspension_strength = 150.0
+support_fraction = 0.313
+walk_speed = 0.2
+foot_swing = 6.0
+follow_target = NodePath("../thing/Body")
+lift_fraction = 0.3
+
+[node name="Armature" parent="Wizard" index="0" unique_id=2073919693]
+transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0, 3.0909152, 0.10399723)
+
+[node name="Cylinder" parent="Wizard/Armature/Skeleton3D" parent_id_path=PackedInt32Array(1845276131, 1831100658) index="0" unique_id=787889778]
+surface_material_override/0 = SubResource("ShaderMaterial_tereu")
+
+[node name="PhysicalBoneSimulator3D" type="PhysicalBoneSimulator3D" parent="Wizard/Armature/Skeleton3D" parent_id_path=PackedInt32Array(1845276131, 1831100658) index="1" unique_id=1648049399]
+
+[node name="Physical Bone Bone_001" type="PhysicalBone3D" parent="Wizard/Armature/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1463945207]
+transform = Transform3D(0.010000001, 0, 0, 0, -0.010000002, 1.1920933e-09, 0, -1.1920933e-09, -0.010000002, 0, -1.4901161e-08, 0.01104527)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -7.450578e-07, 0.39500058)
+body_offset = Transform3D(0.010000001, 0, 0, 0, -1.4210858e-16, -0.0100000035, 0, 0.0100000035, -1.4210858e-16, 0, 0.0039500073, 7.450581e-09)
+bone_name = "Bone.001"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 180.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_001" unique_id=1776877136]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, -0.009654999)
+shape = SubResource("CapsuleShape3D_ealrb")
+
+[node name="Physical Bone Bone_002" type="PhysicalBone3D" parent="Wizard/Armature/Skeleton3D/PhysicalBoneSimulator3D" unique_id=574368668]
+transform = Transform3D(0.010000001, 0, 0, 0, -0.010000002, -3.3947556e-10, 0, 3.3947556e-10, -0.010000002, 0, -2.9802322e-08, 0.018419996)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.2358292e-06, 0.34247476)
+body_offset = Transform3D(0.010000001, 0, 0, 0, 1.9152346e-11, -0.0100000035, 0, 0.0100000035, 1.9152346e-11, 0, 0.0034247488, 2.2351742e-08)
+bone_name = "Bone.002"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 180.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_002" unique_id=2146846443]
+transform = Transform3D(1, 0, 0, 0, -1.1226575e-12, 1, 0, -1, -1.1226575e-12, 0, 0, 0.0054912567)
+shape = SubResource("CapsuleShape3D_jsnrv")
+
+[node name="Physical Bone Bone_003" type="PhysicalBone3D" parent="Wizard/Armature/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1348300365]
+transform = Transform3D(0.010000001, 0, 0, 0, -0.010000002, -3.905377e-10, 0, 3.905377e-10, -0.010000002, 0, -7.450581e-09, 0.024767384)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4896734e-15, 0.29226902)
+body_offset = Transform3D(0.010000001, 0, 0, 0, -2.220446e-16, -0.0100000035, 0, 0.0100000035, -2.220446e-16, 0, 0.0029226914, 0)
+bone_name = "Bone.003"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 180.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_003" unique_id=1438466872]
+transform = Transform3D(1, 0, 0, 0, -7.1054274e-13, 1, 0, -1, -7.1054274e-13, 0, 0, 0.02441597)
+shape = SubResource("CapsuleShape3D_lggff")
+
+[node name="Skeleton3D" parent="Wizard/Armature_001" parent_id_path=PackedInt32Array(1845276131, 2106412851) index="0" unique_id=461141120]
+bones/1/rest = Transform3D(1, 0, 0, 0, 0.9963456, -0.08541134, 0, 0.08541134, 0.9963456, 0, 0.004953155, -7.4505804e-11)
+bones/1/rotation = Quaternion(0.042744737, 0, 0, 0.999086)
+bones/1/scale = Vector3(1.0000002, 0.9999997, 0.9999997)
+bones/2/rest = Transform3D(1, 0, 0, 0, 0.9904252, -0.1380503, 0, 0.1380503, 0.9904252, 0, 0.010411706, 7.4505804e-11)
+bones/3/rest = Transform3D(1, -4.440892e-15, 2.3841858e-07, -2.1067066e-08, 0.99608845, 0.0883617, -2.37486e-07, -0.0883617, 0.99608845, 0, 0.013464945, 7.4505804e-11)
+bones/4/rest = Transform3D(1, 1.5991431e-15, 1.4210855e-14, -1.5991431e-15, 1, 6.707296e-09, -1.4210855e-14, -6.707296e-09, 1, -1.5844937e-18, 0.0038370534, 6.6461324e-12)
+bones/5/rest = Transform3D(-0.19268607, -0.002258152, -0.98125803, 0.9812172, 0.008936525, -0.19269866, 0.009204238, -0.9999577, 0.00049376494, -0.0017438292, 0.008704729, -0.0054292344)
+bones/7/rest = Transform3D(-0.19268608, 0.0022585692, 0.9812579, -0.98121715, 0.0089366445, -0.19269878, -0.009204358, -0.99995756, 0.0004942418, 0.0017438319, 0.008704729, -0.0054292334)
+bones/9/rest = Transform3D(1, 1.4869673e-07, 4.2478558e-07, -1.4869674e-07, -0.7816803, 0.6236792, 4.247857e-07, -0.6236793, -0.78168017, 1.0084907e-09, 0.0035371068, -0.0042299167)
+bones/11/rest = Transform3D(1, 2.2791326e-07, 3.0841096e-07, -2.2791329e-07, -0.29356954, 0.95593745, 3.0841102e-07, -0.9559375, -0.2935695, 1.358452e-09, 0.006344133, -0.0056977607)
+bones/12/rest = Transform3D(1, 2.8680503e-08, 1.7313138e-09, -2.8680496e-08, 0.99273837, 0.12029473, 1.7313713e-09, -0.12029474, 0.99273825, -7.105427e-17, 0.0028986938, 2.9802322e-10)
+bones/14/rest = Transform3D(0.99788165, 0.06458451, -0.007795573, -0.06459175, 0.99791145, -0.000679961, 0.007735377, 0.0011820506, 0.99996924, 0.00015129172, 0.009209738, -0.0009435844)
+bones/16/rest = Transform3D(-2.384185e-07, -0.66984075, -0.7425047, 0.13511656, -0.7356958, 0.66369814, -0.9908294, -0.10032459, 0.090506785, 0, 2.9258237e-10, 3.9898612e-11)
+bones/17/rest = Transform3D(1, -1.5890129e-07, -3.419224e-07, 3.4467433e-07, 0.7528722, 0.65816665, 1.5284036e-07, -0.6581667, 0.75287217, 3.946315e-11, 0.0069609224, -1.9779758e-10)
+bones/17/rotation = Quaternion(-0.35151657, -1.3212254e-07, 1.3447595e-07, 0.93618166)
+bones/17/scale = Vector3(1.0000001, 1.0000001, 1)
+bones/18/rest = Transform3D(1, -5.589127e-09, 2.437601e-07, -6.1010086e-10, 0.99967676, 0.025424264, -2.4382342e-07, -0.025424264, 0.99967676, 5.4528614e-11, 0.012382694, -2.7815106e-10)
+bones/19/rest = Transform3D(0.057593822, 0.99833995, -0.0005333852, -0.99833995, 0.057593524, -0.00056466646, -0.00053300965, 0.00056502107, 0.9999997, 1.1880573e-10, 0.01571424, 9.922502e-10)
+bones/21/rest = Transform3D(-2.384185e-07, 0.66984075, 0.7425047, -0.13511656, -0.7356958, 0.66369814, 0.9908294, -0.10032459, 0.090506785, 0, 2.9258237e-10, 3.9898612e-11)
+bones/22/rest = Transform3D(1, 1.5890129e-07, 3.419224e-07, -3.4467433e-07, 0.7528722, 0.65816665, -1.5284036e-07, -0.6581667, 0.75287217, -3.946315e-11, 0.0069609224, -1.9779758e-10)
+bones/23/rest = Transform3D(1, 5.589127e-09, -2.437601e-07, 6.1010086e-10, 0.99967676, 0.025424264, 2.4382342e-07, -0.025424264, 0.99967676, -5.4528614e-11, 0.012382694, -2.7815106e-10)
+bones/24/rest = Transform3D(0.057593822, -0.99833995, 0.0005333852, 0.99833995, 0.057593524, -0.00056466646, 0.00053300965, 0.00056502107, 0.9999997, -1.1880573e-10, 0.01571424, 9.922502e-10)
+
+[node name="wizard man" parent="Wizard/Armature_001/Skeleton3D" index="0" unique_id=964443977]
+material_override = SubResource("StandardMaterial3D_tereu")
+
+[node name="PhysicalBoneSimulator3D" type="PhysicalBoneSimulator3D" parent="Wizard/Armature_001/Skeleton3D" index="1" unique_id=191266255]
+
+[node name="Physical Bone Waist" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1796342441]
+transform = Transform3D(0.010000001, 0, 0, 0, -0.0099083, -0.001351154, 0, 0.001351154, -0.0099083, 0, -0.0016284883, 0.0024538003)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.0135938e-06, 0.2476513)
+body_offset = Transform3D(0.010000001, 0, 0, 0, -1.1641532e-08, -0.010000002, 0, 0.010000002, -1.1641532e-08, 0, 0.0024765134, -3.7252903e-08)
+bone_name = "Waist"
+joint_constraints/swing_span = 15.0
+joint_constraints/twist_span = 0.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Waist" unique_id=1160994479]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, -3.8146973e-06, -0.005126953)
+shape = SubResource("CapsuleShape3D_jka67")
+
+[node name="Physical Bone Spine1" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=462732445]
+transform = Transform3D(0.010000001, 0, 0, 0, -0.009987497, -0.0004999481, 0, 0.00049994816, -0.009987497, 0, -0.0010336265, 0.010107052)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.7536337e-07, 0.5205826)
+body_offset = Transform3D(0.009999999, 0, 0, 0, 1.3387762e-09, -0.010000005, 0, 0.010000005, 1.3387762e-09, 0, 0.0052058287, -7.450581e-09)
+bone_name = "Spine1"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 45.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Spine1" unique_id=6221013]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 1.9073486e-06, 0.003824234)
+shape = SubResource("CapsuleShape3D_i5arm")
+
+[node name="Physical Bone spine2" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1572525087]
+transform = Transform3D(0.010000001, 0, 0, 0, -0.009960887, 0.0008836169, 0, -0.0008836169, -0.009960887, 0, -0.0013684332, 0.022015493)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.9328505e-06, 0.673541)
+body_offset = Transform3D(0.009999999, 0, 0, 0, 1.1641532e-10, -0.010000006, 0, 0.010000006, 1.1641532e-10, 0, 0.0067354143, -8.940697e-08)
+bone_name = "spine2"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 45.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone spine2" unique_id=950316070]
+transform = Transform3D(1, 0, 0, 0, 1.3783574e-06, 0.9999944, 0, -0.9999944, 1.3783574e-06, 0, 7.6293945e-06, -0.00737381)
+shape = SubResource("CapsuleShape3D_wc5p8")
+
+[node name="Physical Bone neck" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1343213350]
+transform = Transform3D(0.010000001, 2.3841795e-09, 1.5240498e-16, 2.3841797e-09, -0.010000002, -1.08256404e-10, 1.2659474e-16, 1.08256404e-10, -0.010000002, 0, -0.00196331, 0.030637372)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.27185e-15, -1.7135546e-05, 0.191868)
+body_offset = Transform3D(0.009999999, -7.771561e-15, 1.1771283e-16, 9.106753e-17, -4.07554e-11, -0.010000004, 5.3290705e-15, 0.010000004, -4.07554e-11, 0, 0.001918681, 1.7136335e-07)
+bone_name = "neck"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 180.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone neck" unique_id=885009300]
+transform = Transform3D(1, 0, 0, 0, 0, 1, -2.6427428e-19, -1, 0, 0, 0, -0.004263878)
+shape = SubResource("CapsuleShape3D_jsk3o")
+
+[node name="Physical Bone head" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1698179712]
+transform = Transform3D(0.00952094, 0.0025580414, 0.0016757526, 0.003058059, -0.007964191, -0.005217276, 1.0197174e-10, 0.0054797917, -0.008364921, -0.00087174773, 0.0007516295, 0.036909197)
+joint_type = 2
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0891428e-05, -5.1409006e-05, 0.5204081)
+body_offset = Transform3D(0.009520939, 0.0025580388, 0.001675751, 1.680516e-10, 0.0054797935, -0.008364924, -0.0030580573, 0.007964194, 0.005217278, -0.000871744, 0.004353456, -0.002714768)
+bone_name = "head"
+joint_constraints/swing_span = 45.0
+joint_constraints/twist_span = 180.0
+joint_constraints/bias = 0.3
+joint_constraints/softness = 0.8
+joint_constraints/relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone head" unique_id=941524721]
+transform = Transform3D(0.99999994, 1.4901161e-08, 1.4901161e-08, 1.4901161e-08, 0, 1, 1.4901161e-08, -0.9999999, 2.9802322e-08, -2.861023e-06, -9.536743e-07, -0.044758797)
+shape = SubResource("CapsuleShape3D_4arys")
+
+[node name="Physical Bone Left_Leg" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=263118448]
+transform = Transform3D(-2.3462112e-09, -0.007425051, 0.0066984063, 0.010000002, -2.2693425e-09, 9.871206e-10, 7.871554e-10, 0.0066984068, 0.007425052, -0.0023322888, -0.001963161, -0.0025839955)
+joint_type = 3
+joint_offset = Transform3D(0.9999997, 0, 0, 0, 0.70710653, -0.70710653, 0, 0.70710653, 0.70710653, 1.4790961e-06, -8.711518e-05, 0.3480888)
+joint_rotation = Vector3(0.7853982, 0, 0)
+body_offset = Transform3D(0.010000005, 4.0338288e-11, 3.1656933e-10, -5.6694205e-11, 3.7252907e-09, -0.010000002, 1.8873791e-15, 0.010000002, 3.72529e-09, -1.4901161e-08, 0.003480889, 8.698553e-07)
+bone_name = "Left_Leg"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Left_Leg" unique_id=729919821]
+transform = Transform3D(1.0000441, -5.2580162e-12, -5.2580162e-12, -5.3432814e-12, 2.7538454e-14, 1, 7.133849e-12, -1, -2.7538662e-14, 0, -2.3841858e-07, -0.02758789)
+shape = SubResource("CapsuleShape3D_6iypd")
+
+[node name="Physical Bone Bone_L_001" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=479009198]
+transform = Transform3D(-5.827176e-09, -0.009998782, 0.00015612473, 0.010000002, -5.814814e-09, 8.3723783e-10, -7.463522e-10, 0.00015612475, 0.009998783, -0.00475939, -0.0019627735, -0.011358971)
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -3.7269212e-05, -1.9419276e-06, 0.61912096)
+joint_rotation = Vector3(1.5707964, 0, 0)
+body_offset = Transform3D(0.010000003, -2.1536106e-10, 2.6354008e-10, -4.4031e-11, 9.895315e-10, -0.01, 5.995204e-14, 0.010000002, 1.2805673e-09, 3.7252903e-07, 0.006191209, 1.8626451e-08)
+bone_name = "Bone_L.001"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_L_001" unique_id=1909240391]
+transform = Transform3D(1, -2.842171e-14, -4.49063e-12, 6.8212103e-12, 1.1761338e-13, 0.99999225, 1.364242e-12, -0.99999225, -1.1761428e-13, 0, -9.536743e-07, -0.01155591)
+shape = SubResource("CapsuleShape3D_tereu")
+
+[node name="Physical Bone Bone_L_002" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1697232545]
+transform = Transform3D(-3.3901335e-09, -0.009999519, -9.813556e-05, 0.010000002, -3.3972978e-09, 7.133374e-10, -7.4664264e-10, -9.813557e-05, 0.00999952, -0.004779283, -0.0016627908, -0.025408054)
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.030035535, -3.6840913e-05, 0.7858722)
+joint_rotation = Vector3(1.5707964, 0, 0)
+body_offset = Transform3D(0.010000003, -2.2266988e-10, 2.2629454e-10, -7.5703e-11, -8.803902e-10, -0.009999999, -3.8014036e-13, 0.010000001, -5.0204174e-10, 0.00030035526, 0.007858722, 3.6880374e-07)
+bone_name = "Bone_L.002"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_L_002" unique_id=1856332580]
+transform = Transform3D(1, 3.0695446e-12, -2.5579538e-13, 1.762146e-12, -1.3317906e-07, 1, 1.9184654e-12, -1, -1.8067665e-07, 0, -9.536743e-07, -0.070146084)
+shape = SubResource("CapsuleShape3D_cdqbm")
+
+[node name="Physical Bone Bone_L_003" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=637694649]
+transform = Transform3D(-9.262489e-05, -0.009999571, 1.8449525e-09, 0.00057596306, -5.3369204e-06, -0.0099834, 0.0099829715, -9.2471004e-05, 0.00057598774, -0.004701961, 0.0025227964, -0.03352955)
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.00075274805, -2.045426e-05, 0.44938374)
+joint_rotation = Vector3(1.5707964, 0, 0)
+body_offset = Transform3D(0.009999999, 1.9002186e-08, 2.3690518e-08, 2.4563633e-08, -9.908945e-10, -0.010000006, -1.8631738e-08, 0.010000001, -7.4396667e-10, -7.538125e-06, 0.00449384, 2.0489097e-07)
+bone_name = "Bone_L.003"
+joint_constraints/angular_limit_enabled = true
+joint_constraints/angular_limit_upper = 0.0
+joint_constraints/angular_limit_lower = -24.999996
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_L_003" unique_id=877518873]
+transform = Transform3D(1.0000056, -7.338822e-07, -1.3263707e-07, 4.0381565e-10, -1.9615982e-08, 1, -1.0095537e-06, -1.0000019, 1.8451829e-08, 2.3841858e-07, 1.9073486e-06, 0.11641312)
+shape = SubResource("CapsuleShape3D_imku0")
+
+[node name="Physical Bone Right_Leg" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1280393491]
+transform = Transform3D(-2.3462112e-09, 0.007425051, -0.0066984063, -0.010000002, -2.2693425e-09, 9.871206e-10, -7.871554e-10, 0.0066984068, 0.007425052, 0.0023303404, -0.001963161, -0.002584383)
+joint_type = 3
+joint_offset = Transform3D(-1, 1.5099577e-07, 7.1054274e-15, -1.06770166e-07, -0.70710677, -0.7071067, -1.06770145e-07, -0.7071067, 0.70710677, -1.4790987e-06, 8.3316845e-05, 0.34798694)
+joint_rotation = Vector3(0.7853981, 1.0048592e-14, -3.1415925)
+body_offset = Transform3D(0.010000005, -4.0338288e-11, -3.1656933e-10, 5.6694205e-11, 3.7252907e-09, -0.010000002, -1.8873791e-15, 0.010000002, 3.72529e-09, 1.4901161e-08, 0.00347987, -8.34465e-07)
+bone_name = "Right_Leg"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Right_Leg" unique_id=752631052]
+transform = Transform3D(1.0000209, 2.4868996e-12, 2.4868996e-12, 2.4158453e-12, 2.7538046e-14, 1, -3.140599e-12, -1, -2.7538144e-14, 0, -4.7683716e-07, -0.024795055)
+shape = SubResource("CapsuleShape3D_wlxy5")
+
+[node name="Physical Bone Bone_R_001" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1825950777]
+transform = Transform3D(-5.827111e-09, 0.009998783, -0.00015613875, -0.010000002, -5.8147482e-09, 8.3723906e-10, 7.463462e-10, 0.00015613876, 0.0099987835, 0.004753396, -0.001963064, -0.01135923)
+joint_type = 3
+joint_offset = Transform3D(-0.8793148, -0.47623733, 2.0817028e-08, 0, -4.3711307e-08, -0.9999997, 0.4762374, -0.87931466, 3.8436127e-08, 8.2119395e-06, 0.00059830403, 0.6191374)
+joint_rotation = Vector3(1.5707964, -2.645221, 0)
+body_offset = Transform3D(0.0100000035, 2.1529578e-10, -2.6353386e-10, 4.4037884e-11, -1.2107193e-08, -0.010000001, 5.7731597e-15, 0.010000003, -1.2398233e-08, -8.195639e-08, 0.0061913747, -5.9753656e-06)
+bone_name = "Bone_R.001"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_R_001" unique_id=1769998826]
+transform = Transform3D(1, 2.444267e-12, 8.355983e-12, -3.922196e-11, -1.3038505e-07, 0.99997944, -1.0231815e-12, -0.99997944, -1.313166e-07, 1.9073486e-06, -2.3841858e-06, 0.011415243)
+shape = SubResource("CapsuleShape3D_3v7ru")
+
+[node name="Physical Bone Bone_R_002" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=558630722]
+transform = Transform3D(-3.3898526e-09, 0.009999519, 9.813449e-05, -0.010000002, -3.3970167e-09, 7.1331985e-10, 7.466222e-10, -9.81345e-05, 0.00999952, 0.003099382, -0.00318335, -0.025407473)
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.12202108, 0.16794509, 0.78746295)
+joint_rotation = Vector3(1.5707964, 0, 0)
+body_offset = Transform3D(0.010000004, 2.2238877e-10, -2.2627766e-10, 7.572054e-11, -1.0331853e-09, -0.010000001, 6.6124883e-13, 0.010000002, -1.2951211e-09, 0.0012202114, 0.00787463, -0.0016794503)
+bone_name = "Bone_R.002"
+joint_constraints/angular_limit_enabled = false
+joint_constraints/angular_limit_upper = 90.0
+joint_constraints/angular_limit_lower = -90.0
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_R_002" unique_id=1250891842]
+transform = Transform3D(1, -1.8332003e-11, -6.4801498e-12, -8.782308e-12, -4.805624e-07, 1, -1.2917667e-11, -1, -6.4820057e-07, -0.119852066, 0.085124016, -0.086666465)
+shape = SubResource("CapsuleShape3D_tcnuu")
+
+[node name="Physical Bone Bone_R_003" type="PhysicalBone3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D" unique_id=1743244353]
+transform = Transform3D(-9.264003e-05, 0.009999572, -1.1399962e-09, -0.00052091415, -4.827096e-06, -0.009986424, -0.0099859955, -9.251421e-05, 0.0005209365, 0.004679203, 0.0026435778, -0.033529665)
+joint_type = 3
+joint_offset = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.0026342724, 0.0022376834, 0.4614352)
+joint_rotation = Vector3(1.5707964, 0, 0)
+body_offset = Transform3D(0.009999851, -4.301853e-09, 5.510787e-05, 5.510723e-05, 5.105294e-07, -0.009999852, 1.8016806e-09, 0.010000001, 5.1075585e-07, 9.1362745e-07, 0.0046144277, -2.2612512e-05)
+bone_name = "Bone_R.003"
+joint_constraints/angular_limit_enabled = true
+joint_constraints/angular_limit_upper = 0.0
+joint_constraints/angular_limit_lower = -24.999996
+joint_constraints/angular_limit_bias = 0.3
+joint_constraints/angular_limit_softness = 0.9
+joint_constraints/angular_limit_relaxation = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wizard/Armature_001/Skeleton3D/PhysicalBoneSimulator3D/Physical Bone Bone_R_003" unique_id=1842639235]
+transform = Transform3D(1, 1.3411045e-07, -5.538641e-08, 3.092282e-11, -4.0163286e-09, 1, 0, -0.9999905, -6.199116e-09, -1.1920929e-07, -4.7683716e-06, 0.13781929)
+shape = SubResource("CapsuleShape3D_tuemg")
+
+[node name="ice" type="StaticBody3D" parent="." unique_id=2104187275]
+transform = Transform3D(14.941822, 0, 0, 0, 9.068548, -0.33227554, 0, 6.8275604, 0.44133732, -21.92779, 4.884099, 22.817165)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ice" unique_id=209718470]
+shape = SubResource("BoxShape3D_8tsx8")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ice" unique_id=512035638]
+mesh = SubResource("BoxMesh_picb4")
+surface_material_override/0 = SubResource("StandardMaterial3D_4arys")
+
+[node name="Area3D" type="Area3D" parent="ice" unique_id=1100988881]
+script = ExtResource("6_wc5p8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ice/Area3D" unique_id=1302480133]
+transform = Transform3D(0.999999, 0, 0, 0, 0.9999991, 0, 0, 0, 0.99999976, 0, 0, -0.07299852)
+shape = SubResource("BoxShape3D_lhju7")
+
+[node name="Magma" type="StaticBody3D" parent="." unique_id=1497065507]
+transform = Transform3D(12.256278, -2.8380873e-07, -0.31598312, -8.546444, -4.0700417e-07, -0.45314485, 0, 11.351395, -2.4147747e-08, -42.14173, 3.8590622, 2.6457253)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Magma" unique_id=1869635936]
+shape = SubResource("BoxShape3D_8tsx8")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Magma" unique_id=297616015]
+material_override = SubResource("StandardMaterial3D_6iypd")
+mesh = SubResource("BoxMesh_picb4")
+
+[node name="Area3D" type="Area3D" parent="Magma" unique_id=1273880591]
+script = ExtResource("8_jsk3o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Magma/Area3D" unique_id=1806383416]
+transform = Transform3D(0.999999, 0, 0, 0, 0.9999991, 0, 0, 0, 0.99999976, 0, 0, -0.07299852)
+shape = SubResource("BoxShape3D_lhju7")
+
+[connection signal="body_entered" from="ice/Area3D" to="ice/Area3D" method="_on_body_entered"]
+[connection signal="body_exited" from="ice/Area3D" to="ice/Area3D" method="_on_body_exited"]
+[connection signal="body_entered" from="Magma/Area3D" to="Magma/Area3D" method="_on_body_entered"]
+[connection signal="body_exited" from="Magma/Area3D" to="Magma/Area3D" method="_on_body_exited"]
+
+[editable path="thing"]
+[editable path="Wizard"]
